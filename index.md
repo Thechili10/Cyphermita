@@ -14,7 +14,7 @@ permalink: /
     <a class="button button-secondary" href="https://github.com/Thechili10/Cyphermita">Explore on GitHub ↗</a>
   </div>
   <div class="hero-meta">
-    <span><strong>LEARN</strong></span><span>•</span><span><strong>EXPLORE</strong></span><span>•</span><span><strong>READ</strong></span><span>•</span><span><strong>DOCUMENT</span>
+    <span><strong>LEARN</strong></span><span>•</span><span><strong>EXPLORE</strong></span><span>•</span><span><strong>READ</strong></span><span>•</span><span><strong>DOCUMENT</strong></span>
   </div>
 </section>
 
