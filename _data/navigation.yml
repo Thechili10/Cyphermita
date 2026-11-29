@@ -1,6 +1,18 @@
 - title: Home
   url: /
   description: Project introduction and philosophy
-- title: Learning roadmap
+- title: Roadmaps
   url: /roadmap/
-  description: Start with computer fundamentals
+  description: Structured learning paths and sequencing
+- title: Knowledge base
+  url: /knowledge-base/
+  description: Detailed technical explanations
+- title: Writeups
+  url: /writeups/
+  description: Documented walkthroughs and analysis
+- title: Tools
+  url: /tools/
+  description: Software, utilities, and technical references
+- title: Resources
+  url: /resources/
+  description: Books, courses, websites, and documentation
