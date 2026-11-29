@@ -8,13 +8,13 @@ permalink: /
 <section class="hero">
   <div class="eyebrow"><span class="status-dot"></span> OPEN-SOURCE CYBERSECURITY LEARNING PROJECT</div>
   <h1>From zero to<br><span class="gradient-text">cybersecurity.</span></h1>
-  <p class="hero-lede">A structured learning roadmap for aspiring cybersecurity professionals, ethical hackers, and CTF players.</p>
+  <p class="hero-lede">An organized knowledge base of cybersecurity concepts, technical references, learning roadmaps, curated resources, and writeups.</p>
   <div class="hero-actions">
     <a class="button button-primary" href="{{ '/roadmap/' | relative_url }}">Explore the roadmap <span aria-hidden="true">→</span></a>
     <a class="button button-secondary" href="https://github.com/Thechili10/Cyphermita">Explore on GitHub ↗</a>
   </div>
   <div class="hero-meta">
-    <span><strong>LEARN</strong></span><span>•</span><span><strong>EXPLORE</strong></span><span>•</span><span><strong>PRACTICE</strong></span><span>•</span><span><strong>BUILD</strong></span>
+    <span><strong>LEARN</strong></span><span>•</span><span><strong>EXPLORE</strong></span><span>•</span><span><strong>READ</strong></span><span>•</span><span><strong>DOCUMENT</span>
   </div>
 </section>
 
@@ -22,7 +22,7 @@ permalink: /
   <div class="section-heading">
     <p class="eyebrow">THE PROJECT</p>
     <h2>Build knowledge. Then build skills.</h2>
-    <p>Cyphermita is an open-source cybersecurity learning roadmap designed to take you from computer fundamentals to career readiness.</p>
+    <p>Cyphermita is an open-source informational project collecting technical explanations, learning roadmaps, curated resources, and writeups for cybersecurity learners.</p>
   </div>
   <div class="feature-grid">
     <div class="feature-card">
@@ -37,8 +37,8 @@ permalink: /
     </div>
     <div class="feature-card">
       <span class="feature-number">03</span>
-      <h3>Practice with purpose</h3>
-      <p>Use structured learning and hands-on challenges to turn concepts into repeatable problem-solving skills.</p>
+      <h3>Read and analyze</h3>
+      <p>Learn from technical explanations, curated references, and detailed writeups that document concepts and methodology.</p>
     </div>
   </div>
 </section>
@@ -52,6 +52,7 @@ permalink: /
   </div>
 </section>
 
+
 <section class="next-step">
   <div>
     <p class="eyebrow">YOUR STARTING POINT</p>
@@ -60,5 +61,6 @@ permalink: /
   </div>
   <a class="button button-primary" href="{{ '/roadmap/' | relative_url }}">Start learning <span aria-hidden="true">→</span></a>
 </section>
+
 
 <div class="credits">Created by Guillermo Torre, Alec Tholkes, and Braylen Miltead.</div>
