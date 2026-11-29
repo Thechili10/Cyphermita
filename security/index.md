@@ -14,5 +14,5 @@ Explore articles in this category.
 - [Fundamentals]({{ '/security/fundamentals/' | relative_url }})
 - [Web security]({{ '/security/web-security/' | relative_url }})
 - [Network security]({{ '/security/network-security/' | relative_url }})
-- [System security]({{ '/security/system-security/' | relative_url }})
+- [Windows security]({{ '/security/WindowsSecurity/' | relative_url }})
 - [Defensive security]({{ '/security/defensive-security/' | relative_url }})
