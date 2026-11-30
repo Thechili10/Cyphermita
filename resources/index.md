@@ -12,5 +12,5 @@ A curated collection of external material complementing Cyphermita articles. Res
 ## Collections
 
 - [Books]({{ '/resources/books/' | relative_url }})
-- [Courses]({{ '/resources/courses/' | relative_url }})
-- [Websites and documentation]({{ '/resources/websites/' | relative_url }})
+- [Courses(Colleges and Universities)]({{ '/resources/courses/' | relative_url }})
+- [Websites]({{ '/resources/websites/' | relative_url }})
