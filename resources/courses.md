@@ -11,11 +11,36 @@ This section contains a collection of university degree programs related to cybe
 
 The university programs are organized by institution and academic level. The list is not a ranking; it highlights institutions with established programs, relevant technical degrees, and opportunities for specialization.
 
+## University Preview
+
+The following universities and institutions will be discussed in this section:
+
+- **Dakota State University (DSU)** — Cybersecurity, cyber operations, artificial intelligence, computer science, and digital forensics.
+- **United States Air Force Academy (USAFA)** — Undergraduate programs in computer science, cyber science, engineering, data science, and military leadership.
+- **Air Force Institute of Technology (AFIT)** — Graduate education focused on engineering, computer science, cyber operations, and defense.
+- **University of California, Berkeley** — Computer science, electrical engineering, cybersecurity, and artificial intelligence.
+- **Stanford University** — Computer science, artificial intelligence, machine learning, and computer security.
+- **Massachusetts Institute of Technology (MIT)** — Computer science, engineering, artificial intelligence, and advanced computing.
+- **Carnegie Mellon University (CMU)** — Cybersecurity, information security, artificial intelligence, and computer science.
+
+---
+
 ## University Degree Programs
 
-#### *The first university we will discuss here will be the university we are currently studying, Dakota State University (DSU) because of how many cyber/computer-related degrees they offer and the advantages of being a student in this University.*
+<div>
+  <button type="button" onclick="document.querySelectorAll('details').forEach(el => el.open = true)">
+    Expand All
+  </button>
 
-### Dakota State University
+  <button type="button" onclick="document.querySelectorAll('details').forEach(el => el.open = false)">
+    Collapse All
+  </button>
+</div>
+
+<details markdown="1">
+<summary><strong>Dakota State University (DSU)</strong></summary>
+
+The first university we will discuss here will be the university we are currently studying, Dakota State University (DSU), because of how many cyber/computer-related degrees they offer and the advantages of being a student at this university.
 
 [**Dakota State University (DSU)**](https://dsu.edu/) offers a broad selection of programs in cybersecurity, artificial intelligence, computer science, cyber operations, and digital forensics. The Beacom College of Computer and Cyber Sciences is the main building for all cyber-related degrees, including cybersecurity, forensics, networking, business analytics, cryptography, information systems, quantum computing, computer science, and AI.
 
@@ -61,7 +86,43 @@ The university programs are organized by institution and academic level. The lis
 
 For additional programs, specializations, and certificates, consult the [Dakota State University program directory](https://dsu.edu/academics/majors-degrees.html).
 
-### Air Force Institute of Technology (AFIT)
+</details>
+
+<details markdown="1">
+<summary><strong>United States Air Force Academy (USAFA)</strong></summary>
+
+The [**United States Air Force Academy (USAFA)**](https://www.usafa.edu/) is a federal service academy that provides undergraduate education, military training, and leadership development for cadets preparing to become commissioned officers in the United States Air Force and Space Force. Its technical programs include computer science, cyber science, electrical and computer engineering, data science, and systems engineering.
+
+The Academy's Department of Computer and Cyber Sciences provides education in computer systems, software, networks, cyber operations, and security. Its cyber-related academic programs combine technical education with military and operational applications.
+
+#### Bachelor's Degrees (BS)
+
+- [**Computer Science, BS**](https://www.usafa.edu/academic/computer-science/) (Focused on programming, software engineering, computing theory, algorithms, computer architecture, and software systems.)
+
+- [**Cyber Science, BS**](https://www.usafa.edu/academic/cyber-science/) (Focused on computer programming, embedded systems, networking, telecommunications, computer systems, computer investigations, and cyber operations.)
+
+- [**Electrical and Computer Engineering, BS**](https://www.usafa.edu/department/electrical-computer-engineering/) (Focused on designing, developing, and analyzing electrical systems, computer hardware, communications systems, and modern electronic technologies.)
+
+#### Other Related Majors
+
+- **Data Science** — Data analysis, statistical methods, data management, and computational analysis.
+
+- **Systems Engineering** — Systems design, integration, engineering methods, and complex technological systems.
+
+#### Complementary Minors
+
+- **High Performance Computing** — Advanced computational systems and high-performance computing concepts.
+
+- **Quantum Technologies** — Foundations and applications of quantum technologies.
+
+USAFA's computer and cyber-related programs support technical career paths involving cyber operations, computer systems, network defense, software development, and military technology.
+
+For additional majors, minors, curriculum details, and admission requirements, consult the [USAFA Academics website](https://www.usafa.edu/academics/).
+
+</details>
+
+<details markdown="1">
+<summary><strong>Air Force Institute of Technology (AFIT)</strong></summary>
 
 [**Air Force Institute of Technology (AFIT)**](https://www.afit.edu/) provides specialized graduate education in engineering, computer science, cyber operations, and related technical disciplines. Its programs are particularly oriented toward military, defense, and government applications.
 
@@ -73,7 +134,10 @@ For additional programs, specializations, and certificates, consult the [Dakota 
 
 - [**Master of Computer Engineering — Cybersecurity Sequence**](https://www.afit.edu/ccr/page.cfm?page=1475&tabname=Tab1A) (Focused on developing skills in computer engineering and cybersecurity, with an emphasis on designing and protecting computer systems.)
 
-### University of California, Berkeley
+</details>
+
+<details markdown="1">
+<summary><strong>University of California, Berkeley</strong></summary>
 
 [**University of California, Berkeley (UC Berkeley)**](https://www.berkeley.edu/) offers strong programs in computer science, electrical engineering, information security, and artificial intelligence. Its cybersecurity education is particularly associated with the School of Information and its engineering and computing departments.
 
@@ -89,7 +153,10 @@ For additional programs, specializations, and certificates, consult the [Dakota 
 
 - [**Master of Artificial Intelligence and Machine Learning (MAIML)**](https://cdss.berkeley.edu/news/uc-berkeley-announces-new-professional-graduate-degree-ai-and-machine-learning) (Focused on developing advanced skills in machine learning, AI systems, statistical methods, and responsible artificial intelligence.)
 
-### Stanford University
+</details>
+
+<details markdown="1">
+<summary><strong>Stanford University</strong></summary>
 
 [**Stanford University**](https://www.stanford.edu/) offers extensive education and research opportunities in computer science, artificial intelligence, machine learning, and computer security. Cybersecurity is primarily studied through computer science specializations, courses, and research groups.
 
@@ -101,7 +168,10 @@ For additional programs, specializations, and certificates, consult the [Dakota 
 
 - [**Computer Science, MS**](https://www.cs.stanford.edu/masters-specializations) (Focused on developing advanced skills in computer science, with opportunities to specialize in artificial intelligence, computer systems, networking, and computer security.)
 
-### Massachusetts Institute of Technology (MIT)
+</details>
+
+<details markdown="1">
+<summary><strong>Massachusetts Institute of Technology (MIT)</strong></summary>
 
 [**Massachusetts Institute of Technology (MIT)**](https://www.mit.edu/) is known for its research and education in computer science, artificial intelligence, electrical engineering, and advanced computing. Cybersecurity is integrated into its computer science and engineering curriculum and research.
 
@@ -111,7 +181,10 @@ For additional programs, specializations, and certificates, consult the [Dakota 
 
 - [**Computer Science and Engineering, SB (Course 6-3)**](https://catalog.mit.edu/schools/engineering/electrical-engineering-computer-science/) (Focused on developing skills in programming, algorithms, computer architecture, software engineering, and computing systems.)
 
-### Carnegie Mellon University
+</details>
+
+<details markdown="1">
+<summary><strong>Carnegie Mellon University (CMU)</strong></summary>
 
 [**Carnegie Mellon University (CMU)**](https://www.cmu.edu/) is particularly well known for its work in computer science, cybersecurity, artificial intelligence, machine learning, and information systems. Its Information Networking Institute and School of Computer Science offer several specialized pathways.
 
@@ -129,99 +202,9 @@ For additional programs, specializations, and certificates, consult the [Dakota 
 
 - [**MS in Information Technology — Information Security (MSIT-IS)**](https://www.cmu.edu/ini/cybersecurity.html) (Focused on developing skills in information technology, information security, and protecting and managing technological infrastructure.)
 
-### Georgia Institute of Technology
+</details>
 
-[**Georgia Institute of Technology (Georgia Tech)**](https://www.gatech.edu/) offers established programs in cybersecurity, computer science, artificial intelligence, machine learning, and computer engineering.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, BS**](https://www.cc.gatech.edu/degree-programs) (Focused on developing skills in programming, algorithms, computing systems, and artificial intelligence, with opportunities to explore cybersecurity and privacy.)
-
-- [**Computer Engineering, BS**](https://www.ece.gatech.edu/) (Focused on developing skills in computer hardware, software engineering, computer architecture, embedded systems, and secure computing.)
-
-#### Master's Degrees
-
-- [**Cybersecurity, MS**](https://www.cc.gatech.edu/degree-programs) (Focused on developing advanced skills in information security, cyber-physical systems, and cybersecurity policy.)
-
-- [**Artificial Intelligence, MS**](https://tech.ai.gatech.edu/education/degree-programs) (Focused on developing advanced skills in artificial intelligence, machine learning, and intelligent systems.)
-
-- [**Computer Science, MS**](https://www.cc.gatech.edu/degree-programs) (Focused on developing advanced skills in computer science, artificial intelligence, machine learning, computer systems, and security.)
-
-### University of Michigan — Ann Arbor
-
-[**University of Michigan — Ann Arbor**](https://umich.edu/) offers programs in computer science, information science, artificial intelligence, data science, and computer security. Its research opportunities span privacy, secure systems, machine learning, and human-centered computing.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, BS**](https://cse.engin.umich.edu/) (Focused on developing skills in programming, algorithms, computer systems, artificial intelligence, and software development.)
-
-#### Master's Degrees
-
-- [**Master of Applied Data Science (MADS)**](https://www.si.umich.edu/programs/degree-programs/master-applied-data-science) (Focused on developing skills in data science, machine learning, data analysis, and applying AI to real-world problems.)
-
-- [**Master of Science in Information (MSI)**](https://www.si.umich.edu/programs/degree-programs/master-science-information) (Focused on developing skills in information technology, data science, information systems, and human-computer interaction, with opportunities to explore security and privacy.)
-
-### University of Maryland — College Park
-
-[**University of Maryland, College Park (UMD)**](https://umd.edu/) has strong programs in cybersecurity, computer science, artificial intelligence, and engineering. Its Maryland Cybersecurity Center supports research and education in information security and privacy.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, BS — Cybersecurity Specialization**](https://undergrad.cs.umd.edu/node/4122516) (Focused on developing skills in network security, operating systems security, cryptography, and protecting computer systems.)
-
-- [**Computer Science, BS**](https://www.cs.umd.edu/) (Focused on developing skills in programming, algorithms, computing systems, and artificial intelligence.)
-
-#### Master's Degrees
-
-- [**Cybersecurity, Master of Engineering (MEng)**](https://mage.umd.edu/programs/cybersecurity) (Focused on developing advanced skills in cybersecurity engineering, secure systems, network security, penetration testing, and critical infrastructure protection.)
-
-- [**Artificial Intelligence, MS**](https://cmns.umd.edu/graduate/science-academy/artificial-intelligence-master-science) (Focused on developing advanced skills in machine learning, deep learning, AI-driven decision-making, and responsible AI development.)
-
-### Cornell University
-
-[**Cornell University**](https://www.cornell.edu/) offers programs in computer science, information science, artificial intelligence, machine learning, and computer security. Its Bowers College of Computing and Information Science supports research across these areas.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, BA / BS**](https://www.cs.cornell.edu/) (Focused on developing skills in algorithms, programming, artificial intelligence, machine learning, computer systems, networking, and security.)
-
-- [**Information Science, BS**](https://infosci.cornell.edu/) (Focused on developing skills in computing, information systems, data science, and human-centered technology, with opportunities to explore security and privacy.)
-
-#### Master's Degrees
-
-- [**Computer Science, MS**](https://courses.cornell.edu/programs/computer-science-ms/) (Focused on developing advanced skills in computer science, artificial intelligence, machine learning, and computer systems.)
-
-- [**Computer Science, MEng**](https://www.cs.cornell.edu/) (Focused on developing advanced technical skills in computer science and engineering through graduate coursework and practical projects.)
-
-### Harvard University
-
-[**Harvard University**](https://www.harvard.edu/) offers programs in computer science, artificial intelligence, data science, and cybersecurity through its School of Engineering and Applied Sciences and Division of Continuing Education.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, AB**](https://www.harvard.edu/programs/computer-science/) (Focused on developing skills in programming, algorithms, computing systems, artificial intelligence, and the fundamentals of computer science.)
-
-#### Master's Degrees
-
-- [**Cybersecurity, ALM**](https://www.harvard.edu/programs/cybersecurity/) (Focused on developing advanced skills in information security, privacy, cryptography, cloud infrastructure, and application security.)
-
-### University of Illinois Urbana-Champaign
-
-[**University of Illinois Urbana-Champaign (UIUC)**](https://illinois.edu/) offers programs in computer science, artificial intelligence, information sciences, and computer engineering. Its computing departments provide opportunities for cybersecurity-related coursework and research.
-
-#### Bachelor's Degrees
-
-- [**Computer Science, BS**](https://cs.illinois.edu/) (Focused on developing skills in programming, algorithms, computer architecture, operating systems, and artificial intelligence.)
-
-- [**Computer Engineering, BS**](https://ece.illinois.edu/) (Focused on developing skills in computer hardware, software engineering, computer architecture, embedded systems, and secure computing.)
-
-#### Master's Degrees
-
-- [**Computer Science, MS**](https://cs.illinois.edu/) (Focused on developing advanced skills in computer science, artificial intelligence, machine learning, computer systems, and security.)
-
-- [**Computer Science, MCS**](https://cs.illinois.edu/) (Focused on developing advanced practical skills in computer science and applying computing technologies to real-world problems.)
-
-- [**Information Management, MS**](https://ischool.illinois.edu/) (Focused on developing skills in information systems, data management, information technology, and information security.)
+---
 
 ## Choosing a University
 
@@ -235,3 +218,7 @@ When comparing cybersecurity and AI degree programs, consider the following:
 - **Industry and government recognition:** Look for relevant designations, such as the NSA and Department of Homeland Security National Centers of Academic Excellence in Cybersecurity (NCAE-C).
 - **Cost and flexibility:** Compare tuition, scholarships, online availability, transfer-credit policies, and program duration.
 - **Admission requirements:** Some institutions, particularly military-oriented institutions such as AFIT, have additional eligibility requirements.
+
+---
+
+Program names, curricula, admission requirements, and availability can change. Always consult the university's official program page for the most current information.
