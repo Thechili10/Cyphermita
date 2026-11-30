@@ -11,6 +11,6 @@ Roadmaps provide suggested sequences for studying IT and cybersecurity, connect 
 
 ## Roadmap
 
-- [Computer Fundamentals]({{ '/roadmaps/STAGE-01/' | relative_url }})
+- [STAGE 01 - Computer Fundamentals]({{ '/roadmaps/STAGE-01/' | relative_url }})
 
 Additional learning paths may be added as the knowledge base expands.
