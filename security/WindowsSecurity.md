@@ -46,7 +46,7 @@ To detect malware, look out for the following warning signs:
 * **Lingering damage:** Even after successfully removing malware, the damage isn't necessarily fixed; leftover effects can remain in your computer, exploiting further weaknesses and leading to ongoing problems.
 ## Sources
 * “Tips for Securing Windows.” *Office of Innovative Technologies, University of Tennessee, Knoxville*, [https://oit.utk.edu/security/learning-library/article-archive/tips-for-securing-windows/](https://oit.utk.edu/security/learning-library/article-archive/tips-for-securing-windows/). Accessed 8 Nov. 2026.
-* Microsoft. “Security.” *Microsoft Support*, [[https://support.microsoft.com/en-us/windows/security](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview). Accessed 8 Nov. 2026.
+* Microsoft. "[Windows Security app overview](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview)." *Microsoft Support*.
 * National Cybersecurity Alliance. *Stay Safe Online*. [https://staysafeonline.org/](https://staysafeonline.org/). Accessed 8 Nov. 2026.
 *  “Malware: How to Protect Against, Detect, and Remove It.” *Consumer Advice, Federal Trade Commission*, Apr. 2025, [https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it](https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it). Accessed 8 Nov. 2026.
 * Aboaoja, Faitouri A., et al. “Malware Detection Issues, Challenges, and Future Directions: A Survey.” *Applied Sciences*, vol. 12, no. 17, 2022, article 8482, [https://doi.org/10.3390/app12178482](https://doi.org/10.3390/app12178482). Accessed 8 Nov. 2026.
