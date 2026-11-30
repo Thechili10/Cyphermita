@@ -1,7 +1,7 @@
 ---
 searchable: true
 title: Learning Roadmap
-description: Stage 01 of the Cyphermita cybersecurity learning roadmap: computer fundamentals.
+description: "Stage 01 of the Cyphermita cybersecurity learning roadmap: computer fundamentals."
 permalink: /roadmaps/STAGE-01/
 ---
 
