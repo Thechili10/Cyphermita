@@ -10,7 +10,7 @@ permalink: /
   <h1>From zero to<br><span class="gradient-text">cybersecurity.</span></h1>
   <p class="hero-lede">An organized knowledge base of cybersecurity concepts, technical references, learning roadmaps, curated resources, and writeups.</p>
   <div class="hero-actions">
-    <a class="button button-primary" href="{{ '/roadmap/' | relative_url }}">Explore the roadmap <span aria-hidden="true">→</span></a>
+    <a class="button button-primary" href="{{ '/roadmaps/' | relative_url }}">Explore the roadmap <span aria-hidden="true">→</span></a>
     <a class="button button-secondary" href="https://github.com/Thechili10/Cyphermita">Explore on GitHub ↗</a>
   </div>
   <div class="hero-meta">
@@ -59,7 +59,7 @@ permalink: /
     <h2>Every expert starts with the fundamentals.</h2>
     <p>Follow the roadmap one stage at a time. Build a strong base before taking on more advanced security topics.</p>
   </div>
-  <a class="button button-primary" href="{{ '/roadmap/' | relative_url }}">Start learning <span aria-hidden="true">→</span></a>
+  <a class="button button-primary" href="{{ '/roadmaps/' | relative_url }}">Start learning <span aria-hidden="true">→</span></a>
 </section>
 
 
