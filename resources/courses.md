@@ -37,10 +37,10 @@ The following universities and institutions will be discussed in this section:
   </button>
 </div>
 
+### *The first university we will discuss here will be the university we are currently studying, Dakota State University (DSU), because of how many cyber/computer-related degrees they offer and the advantages of being a student at this university.*
+
 <details markdown="1">
 <summary><strong>Dakota State University (DSU)</strong></summary>
-
-The first university we will discuss here will be the university we are currently studying, Dakota State University (DSU), because of how many cyber/computer-related degrees they offer and the advantages of being a student at this university.
 
 [**Dakota State University (DSU)**](https://dsu.edu/) offers a broad selection of programs in cybersecurity, artificial intelligence, computer science, cyber operations, and digital forensics. The Beacom College of Computer and Cyber Sciences is the main building for all cyber-related degrees, including cybersecurity, forensics, networking, business analytics, cryptography, information systems, quantum computing, computer science, and AI.
 
