@@ -1,16 +1,18 @@
 ---
-title: Roadmaps
-description: Learning paths outlining what to study and in what order.
-permalink: /roadmaps/
+title: Security
+description: Core cybersecurity concepts and major security disciplines.
+permalink: /security/
 searchable: true
 ---
 
-# Roadmaps
+# Security
 
-Roadmaps provide suggested sequences for studying IT and cybersecurity, connect foundational knowledge to specialized topics, and link to relevant articles and references.
+Explore articles in this category.
 
-## Roadmap
+## Topics
 
-- [Cybersecurity learning roadmap]({{ '/roadmap/' | relative_url }})
-
-Additional learning paths may be added as the knowledge base expands.
+- [Fundamentals]({{ '/security/fundamentals/' | relative_url }})
+- [Web security]({{ '/security/web-security/' | relative_url }})
+- [Network security]({{ '/security/network-security/' | relative_url }})
+- [Windows security]({{ '/security/WindowsSecurity/' | relative_url }})
+- [Defensive security]({{ '/security/defensive-security/' | relative_url }})
