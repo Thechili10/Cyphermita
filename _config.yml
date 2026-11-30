@@ -1,7 +1,9 @@
 title: Cyphermita
 description: From zero to cybersecurity — a structured learning roadmap for aspiring cybersecurity professionals, ethical hackers, and CTF players.
+
 url: "https://thechili10.github.io"
 baseurl: "/Cyphermita"
+
 lang: en
 author: "Guillermo Torre, Alec Tholkes, and Braylen Miltead"
 
@@ -16,7 +18,6 @@ plugins: []
 
 exclude:
   - docs
-  - search
   - mkdocs.yml
   - Gemfile
   - Gemfile.lock
